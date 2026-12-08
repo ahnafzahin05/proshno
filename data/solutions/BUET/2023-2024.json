@@ -1,0 +1,505 @@
+{
+  "university": "BUET",
+  "year": "2023-2024",
+  "language": "en",
+  "attribution": "Translated and adapted from the supplied Bangla solution booklet; calculations follow its worked approach where the question values match.",
+  "solutions": {
+    "written-buet-2023-2024-001": {
+      "sourcePages": [
+        95
+      ],
+      "steps": [
+        "At the meeting point, the ambulance and car have traveled to the same coordinate. Let $t$ be the time after the ambulance starts.",
+        "Ambulance displacement: $s_a=ut+\\frac12at^2=15t+\\frac12(5)t^2=15t+2.5t^2$. Car position measured from the same origin: $s_c=100+30t$.",
+        "Set $s_a=s_c$: $2.5t^2-15t-100=0$. Divide by 2.5: $t^2-6t-40=0=(t-10)(t+4)$.",
+        "The physical root is $t=10$ s. Then $s_a=15(10)+2.5(100)=400$ m. The ambulance covers $\\boxed{400\\,\\text{m}}$."
+      ],
+      "answer": "$400\\,\\text{m}$",
+      "adapted": true
+    },
+    "written-buet-2023-2024-002": {
+      "sourcePages": [
+        93
+      ],
+      "steps": [
+        "The two expressions are both equal to $z$, so their product is $z^2$: $(x\\cos\\theta+y\\sin\\theta)(x\\sec\\theta+y\\csc\\theta)=z^2$.",
+        "Expand: $x^2+y^2+xy(\\tan\\theta+\\cot\\theta)=z^2$.",
+        "Rearrange and divide by $xy$: $\\tan\\theta+\\cot\\theta=(z^2-x^2-y^2)/(xy)$.",
+        "Since $\\tan\\theta+\\cot\\theta=1/(\\sin\\theta\\cos\\theta)=2/\\sin2\\theta$, equating the two expressions gives $2/\\sin2\\theta=(z^2-x^2-y^2)/(xy)$.",
+        "Therefore $\\boxed{\\sin2\\theta=2xy/(z^2-x^2-y^2)}$."
+      ],
+      "answer": "$\\dfrac{2xy}{z^2-x^2-y^2}$"
+    },
+    "written-buet-2023-2024-003": {
+      "sourcePages": [
+        93
+      ],
+      "steps": [
+        "Expand the determinant $D=\\left|\\begin{smallmatrix}1+x&1&1\\\\1&1+y&1\\\\1&1&1+z\\end{smallmatrix}\\right|$ along row 1.",
+        "$D=(1+x)[(1+y)(1+z)-1]-[(1+z)-1]+[1-(1+y)]$.",
+        "Simplification gives $D=xy+xz+yz+xyz$. The condition $D=0$ therefore gives $xy+xz+yz=-xyz$.",
+        "Divide by $xyz\\ne0$: $1/z+1/y+1/x=-1$. Thus $\\boxed{1/x+1/y+1/z=-1}$."
+      ],
+      "answer": "$-1$"
+    },
+    "written-buet-2023-2024-004": {
+      "sourcePages": [
+        95
+      ],
+      "steps": [
+        "In the right triangle, $f(\\theta)=x/r=\\cos\\theta$. Substitute in the given condition: $1/\\cos2\\theta-1/\\cos\\theta=2$.",
+        "Multiply by $\\cos2\\theta\\cos\\theta$: $\\cos\\theta-\\cos2\\theta=2\\cos2\\theta\\cos\\theta$.",
+        "Use $2\\cos2\\theta\\cos\\theta=\\cos3\\theta+\\cos\\theta$. Cancel $\\cos\\theta$ to get $\\cos3\\theta+\\cos2\\theta=0$.",
+        "Sum-to-product gives $2\\cos(5\\theta/2)\\cos(\\theta/2)=0$. Hence either $\\theta=(2n+1)\\pi/5$ or $\\theta=(2n+1)\\pi$.",
+        "The roots from $\\cos(5\\theta/2)=0$ are $\\theta=\\pm\\pi/5,\\pm3\\pi/5$. The other factor $\\cos(\\theta/2)=0$ gives $\\theta=\\pm\\pi$; the interval excludes $-\\pi$ but includes $\\pi$. Therefore the full set in the stated interval is $\\boxed{\\pm\\pi/5,\\pm3\\pi/5,\\pi}$. The scanned answer omits the included endpoint $\\pi$."
+      ],
+      "answer": "$\\pm\\dfrac{\\pi}{5},\\;\\pm\\dfrac{3\\pi}{5}$"
+    },
+    "written-buet-2023-2024-005": {
+      "sourcePages": [
+        94
+      ],
+      "steps": [
+        "For a sphere, $V=\\frac43\\pi r^3$. Differentiate: $dV/dt=4\\pi r^2(dr/dt)$.",
+        "Its surface area is $A=4\\pi r^2$, so $dA/dt=8\\pi r(dr/dt)$.",
+        "Divide the rates to eliminate $dr/dt$: $(dA/dt)/(dV/dt)=2/r$.",
+        "Diameter 34 cm gives $r=17$ cm. With the site value $dV/dt=3.54$ cm$^3$/s, $dA/dt=2(3.54)/17=0.416$ cm$^2$/s (approx.).",
+        "The scan uses a different rate (13 cm$^3$/s); the result here follows the question value currently shown on Proshno."
+      ],
+      "answer": "$0.416\\,\\text{cm}^2\\text{s}^{-1}$",
+      "adapted": true
+    },
+    "written-buet-2023-2024-006": {
+      "sourcePages": [
+        95
+      ],
+      "steps": [
+        "Let the tie point be at height $h$ and the rope make angle $\\theta$ with the ground. The rope length is 20 m, so $h=20\\sin\\theta$.",
+        "The applied turning moment is proportional to $\\sin2\\theta$. It is greatest when $\\sin2\\theta=1$.",
+        "Thus $2\\theta=90^\\circ$ and $\\theta=45^\\circ$. Therefore $h=20\\sin45^\\circ=10\\sqrt2$ m.",
+        "Tie the rope at $\\boxed{10\\sqrt2\\,\\text{m}}$ above the ground."
+      ],
+      "answer": "$10\\sqrt2\\,\\text{m}$"
+    },
+    "written-buet-2023-2024-007": {
+      "sourcePages": [
+        93
+      ],
+      "steps": [
+        "The scanned solution page derives $x-y-6=0$ from its displayed intercept construction.",
+        "The question text currently stored on Proshno says the line intersects both positive axes at equal distances, which by itself gives a different family of lines ($x+y=p$). Its added condition involving $(0,0)$ and $(a,b)$ is not clear in the stored wording.",
+        "The scanned result is $x-y-6=0$, but it does not have equal positive intercepts. Please review the question transcription/image before presenting one of these as the definitive answer."
+      ],
+      "answer": "The stored wording and scan are inconsistent; source page gives x-y-6=0.",
+      "adapted": true
+    },
+    "written-buet-2023-2024-008": {
+      "sourcePages": [
+        94
+      ],
+      "steps": [
+        "Let the roots be $\\alpha,\\beta$. Vieta gives $\\alpha+\\beta=-b/a$ and $\\alpha\\beta=c/a$.",
+        "The scan appears to use $3b^3+3a^2c+3ac^2=9abc$, while the current site text reads $3b^3+9a^2c+ac^2=9abc$. The remaining algebra follows the scanned coefficients.",
+        "Divide the scanned equation by $a^3$: $3(b/a)^3+3(c/a)+3(c/a)^2=9(b/a)(c/a)$. Substitute $b/a=-(\\alpha+\\beta)$ and $c/a=\\alpha\\beta$.",
+        "After collecting terms: $(\\alpha+\\beta)^3-3(\\alpha+\\beta)\\alpha\\beta-\\alpha\\beta-\\alpha^2\\beta^2=0$. Expand the cube and cancel: $\\alpha^3+\\beta^3-\\alpha\\beta-\\alpha^2\\beta^2=0$.",
+        "Factor: $\\alpha^2(\\alpha-\\beta^2)-\\beta(\\alpha-\\beta^2)=0$, so $(\\alpha-\\beta^2)(\\alpha^2-\\beta)=0$. Hence $\\alpha=\\beta^2$ or $\\beta=\\alpha^2$."
+      ],
+      "answer": "For the scanned condition: $\\alpha=\\beta^2$ or $\\beta=\\alpha^2$",
+      "adapted": true
+    },
+    "written-buet-2023-2024-009": {
+      "sourcePages": [
+        95
+      ],
+      "steps": [
+        "For a projectile, vertical position at horizontal distance $x$ is $y=x\\tan\\theta-gx^2/(2u^2\\cos^2\\theta)$.",
+        "At the post top, $y=10$ m, $u=20$ m/s, and $g=10$ m/s$^2$. Equivalently, maximum height is $H=u^2\\sin^2\\theta/(2g)$.",
+        "Set $10=20^2\\sin^2\\theta/(20)$; hence $\\sin^2\\theta=1/2$ and $\\theta=45^\\circ$.",
+        "The range is $R=u^2\\sin2\\theta/g=400/10=40$ m. The 10 m height is reached symmetrically on either side of the peak, so the horizontal position on the ascending side is $R/2=20$ m.",
+        "The launch angle and post distance are $\\boxed{45^\\circ}$ and $\\boxed{20\\,\\text{m}}$."
+      ],
+      "answer": "$45^\\circ$; $20\\,\\text{m}$"
+    },
+    "written-buet-2023-2024-010": {
+      "sourcePages": [
+        94
+      ],
+      "steps": [
+        "The boundary curves cross where $e^{1+2y}=e^{1-y}$; equal exponents give $y=0$.",
+        "For $-2\\le y\\le0$, $e^{1-y}$ is the right curve. For $0\\le y\\le1$, $e^{1+2y}$ is the right curve.",
+        "Therefore $A=\\int_{-2}^{0}(e^{1-y}-e^{1+2y})dy+\\int_0^1(e^{1+2y}-e^{1-y})dy$.",
+        "Antiderivatives: $\\int e^{1-y}dy=-e^{1-y}$ and $\\int e^{1+2y}dy=\\frac12e^{1+2y}$.",
+        "Evaluate both endpoint differences and add them: $A\\approx22.998$ square units."
+      ],
+      "answer": "$22.998$ square units (approximately)"
+    },
+    "written-buet-2023-2024-011": {
+      "sourcePages": [
+        94
+      ],
+      "steps": [
+        "$z_1=1-\\sqrt3i$ lies in quadrant IV. Its reference angle is $\\tan^{-1}(\\sqrt3)=\\pi/3$, so $\\arg z_1=-\\pi/3$.",
+        "$z_2=\\sqrt3-i$ also lies in quadrant IV. Its reference angle is $\\tan^{-1}(1/\\sqrt3)=\\pi/6$, so $\\arg z_2=-\\pi/6$.",
+        "Angle between them is $|\\arg z_1-\\arg z_2|=|-\\pi/3+\\pi/6|=\\boxed{\\pi/6=30^\\circ}$."
+      ],
+      "answer": "$\\pi/6$ (30°)"
+    },
+    "written-buet-2023-2024-012": {
+      "sourcePages": [
+        93
+      ],
+      "steps": [
+        "Let $u=4x(1-4x^2)^{-1/2}$, so $y=\\tan^{-1}u$ and $dy/dx=u'/(1+u^2)$.",
+        "Differentiate: $u'=4(1-4x^2)^{-1/2}+16x^2(1-4x^2)^{-3/2}=4(1-4x^2)^{-3/2}$.",
+        "$1+u^2=1+16x^2/(1-4x^2)=(1+12x^2)/(1-4x^2)$.",
+        "Substitute and cancel one factor $1-4x^2$: $dy/dx=4/[(1+12x^2)\\sqrt{1-4x^2}]$."
+      ],
+      "answer": "$\\dfrac{4}{(1+12x^2)\\sqrt{1-4x^2}}$"
+    },
+    "written-buet-2023-2024-013": {
+      "sourcePages": [
+        94
+      ],
+      "steps": [
+        "Start with $4x^2-8x-5y^2-20y-36=0$. Group the $x$ and $y$ terms: $4(x^2-2x)-5(y^2+4y)-36=0$.",
+        "Complete squares: $x^2-2x=(x-1)^2-1$ and $y^2+4y=(y+2)^2-4$.",
+        "Substitute: $4[(x-1)^2-1]-5[(y+2)^2-4]-36=0$, which simplifies to $4(x-1)^2-5(y+2)^2=20$.",
+        "Divide by 20: $(x-1)^2/5-(y+2)^2/4=1$. It is a horizontal hyperbola with center $(1,-2)$ and transverse axis $y=-2$.",
+        "Here $a^2=5,b^2=4$, so $c^2=a^2+b^2=9$. Vertices are $(1\\pm\\sqrt5,-2)$ and foci are $(1\\pm3,-2)$."
+      ],
+      "answer": "$\\dfrac{(x-1)^2}{5}-\\dfrac{(y+2)^2}{4}=1$; transverse axis $y=-2$",
+      "adapted": true
+    },
+    "written-buet-2023-2024-014": {
+      "sourcePages": [],
+      "steps": [
+        "The circle has center $O=(0,0)$ and radius 8. The midpoint of the chord is $M=(-3,3)$.",
+        "The radius slope is $m_{OM}=(3-0)/(-3-0)=-1$. A radius to a chord midpoint is perpendicular to that chord, so the chord slope is $1$.",
+        "Use point-slope form through $M$: $y-3=1(x+3)$.",
+        "Thus the chord equation is $\\boxed{y=x+6}$."
+      ],
+      "answer": "$y=x+6$",
+      "adapted": true
+    },
+    "written-buet-2023-2024-015": {
+      "sourcePages": [
+        10
+      ],
+      "steps": [
+        "(i) With $S_1$ open and $S_2$ closed, the 10 V battery reverse-biases the Ge diode. It does not conduct, so $I_1=0$ A. The marked diode polarity gives $V_1=-10$ V.",
+        "(ii) With $S_1$ closed and $S_2$ open, the 5 V battery forward-biases the Ge diode. Its forward drop is $V_d=0.3$ V.",
+        "The resistor voltage is $V_R=5-0.3=4.7$ V. Ohm’s law gives $I_1=V_R/R=4.7/10=0.47$ A.",
+        "Therefore in case (ii), $V_1=0.3$ V and $I_1=0.47$ A."
+      ],
+      "answer": "(i) $V_1=-10\\,\\text{V}, I_1=0$; (ii) $V_1=0.3\\,\\text{V}, I_1=0.47\\,\\text{A}$"
+    },
+    "written-buet-2023-2024-016": {
+      "sourcePages": [
+        9
+      ],
+      "steps": [
+        "For SHM, speed at displacement $x$ is $v=\\omega\\sqrt{A^2-x^2}$. Since the same particle is considered, the angular frequency cancels in a speed ratio.",
+        "$v_2/v_1=\\sqrt{(A_2^2-x^2)/(A_1^2-x^2)}$. Substitute $v_2/v_1=2$, $A_1=10$ cm, and $x=6$ cm.",
+        "$2=\\sqrt{(A_2^2-36)/(100-36)}$. Squaring: $4=(A_2^2-36)/64$.",
+        "Thus $A_2^2=4(64)+36=292$ and $A_2=\\sqrt{292}=17.09$ cm."
+      ],
+      "answer": "$17.09\\,\\text{cm}$"
+    },
+    "written-buet-2023-2024-017": {
+      "sourcePages": [
+        9
+      ],
+      "steps": [
+        "The refrigerator must remove the latent heat $Q_2=mL_f$ from the water. For $m=1$ kg and $L_f=3.36\\times10^5$ J kg$^{-1}$, $Q_2=3.36\\times10^5$ J.",
+        "The cold reservoir is $T_2=273$ K and the hot reservoir is $T_1=27+273=300$ K.",
+        "For a reversible refrigerator, $Q_1/T_1=Q_2/T_2$. Since $W=Q_1-Q_2$, this gives $W/Q_2=(T_1-T_2)/T_2$.",
+        "$W=(300-273)/273\\times3.36\\times10^5=33230.8$ J. Thus $W\\approx3.32\\times10^4$ J."
+      ],
+      "answer": "$3.32\\times10^4\\,\\text{J}$"
+    },
+    "written-buet-2023-2024-018": {
+      "sourcePages": [
+        10
+      ],
+      "steps": [
+        "At $P=3$ atm and $T=300$ K, the number density is $n=PN_A/(RT)$.",
+        "$n=[3(1.013\\times10^5)(6.023\\times10^{23})]/[8.314(300)]=7.34\\times10^{25}$ molecules m$^{-3}$.",
+        "The molecular radius is $1$ Å, so the diameter is $d=2\\times10^{-10}$ m.",
+        "Maxwell’s formula is $\\lambda=1/(\\sqrt2\\pi d^2n)$. Substitute: $\\lambda=1/[\\sqrt2\\pi(2\\times10^{-10})^2(7.34\\times10^{25})]=7.67\\times10^{-8}$ m."
+      ],
+      "answer": "$7.67\\times10^{-8}\\,\\text{m}$"
+    },
+    "written-buet-2023-2024-019": {
+      "sourcePages": [
+        9
+      ],
+      "steps": [
+        "At breaking, the elastic strain energy stored in the wire is converted to heat: $mcS\\Delta T=\\frac12F\\Delta L$.",
+        "Young’s modulus gives $Y=FL/(A\\Delta L)$, hence $\\Delta L=FL/(AY)$. The wire mass is $m=\\rho AL$.",
+        "Substitute: $\\rho ALS\\Delta T=\\frac12F[FL/(AY)]$. Cancel $L$ and rearrange: $\\Delta T=F^2/(2A^2Y\\rho S)$.",
+        "Use $F=20(9.8)$ N, $A=\\pi(0.001)^2$ m$^2$, $Y=1.2\\times10^{11}$ Pa, $\\rho=9000$ kg m$^{-3}$, and $S=420$ J kg$^{-1}$ K$^{-1}$.",
+        "Substitution gives $\\Delta T=4.29\\times10^{-3}$ K."
+      ],
+      "answer": "$4.29\\times10^{-3}\\,\\text{K}$"
+    },
+    "written-buet-2023-2024-020": {
+      "sourcePages": [
+        9
+      ],
+      "steps": [
+        "Energy conservation for the collision is $K_i=E_{\\gamma1}+E_{\\gamma2}+K_f$.",
+        "Use $E_\\gamma=hc/\\lambda$ and $hc=12400$ eV Å. Thus $E_{\\gamma1}=12400/300=41.33$ eV and $E_{\\gamma2}=12400/1000=12.40$ eV.",
+        "$K_f=100-41.33-12.40=46.27$ eV $=46.27(1.602\\times10^{-19})$ J.",
+        "With $K_f=\\frac12m_ev^2$, $v=\\sqrt{2K_f/m_e}$. Using $m_e=9.11\\times10^{-31}$ kg gives $v=4.03\\times10^6$ m s$^{-1}$."
+      ],
+      "answer": "$4.03\\times10^6\\,\\text{m s}^{-1}$"
+    },
+    "written-buet-2023-2024-021": {
+      "sourcePages": [
+        9
+      ],
+      "steps": [
+        "Convert the pressure: $80$ mmHg $=0.080$ mHg. Therefore $p=\\rho gh=(13.6\\times10^3)(9.8)(0.080)$ Pa.",
+        "Each beat pumps $70$ mL $=70\\times10^{-6}$ m$^3$. At 90 beats min$^{-1}$, the time per beat is $60/90$ s.",
+        "Work per beat is $W=p\\Delta V$, so average power is $P=W/t=p\\Delta V/(60/90)$.",
+        "Substitute to obtain $P=1.12$ W."
+      ],
+      "answer": "$1.12\\,\\text{W}$"
+    },
+    "written-buet-2023-2024-022": {
+      "sourcePages": [
+        10
+      ],
+      "steps": [
+        "For parallel plates, the uniform field between them is $E=V/d$.",
+        "The plate separation is $10$ mm $=10^{-2}$ m and the potential difference is 100 V.",
+        "$E=100/(10\\times10^{-3})=10000$ V m$^{-1}$. Hence $E=1.0\\times10^4$ V m$^{-1}$."
+      ],
+      "answer": "$1.0\\times10^4\\,\\text{V m}^{-1}$"
+    },
+    "written-buet-2023-2024-023": {
+      "sourcePages": [
+        10
+      ],
+      "steps": [
+        "Convert the takeoff speed: $80$ km h$^{-1}=80(1000/3600)=22.22$ m s$^{-1}$.",
+        "From $v^2=u^2+2as$ with $u=0$ and $s=100$ m, $a=(22.22)^2/(2\\times100)=2.47$ m s$^{-2}$.",
+        "The engine must supply acceleration and overcome friction: $F-\\mu mg=ma$, so $F=m(a+\\mu g)$.",
+        "$F=10000[2.47+0.2(9.8)]=4.43\\times10^4$ N."
+      ],
+      "answer": "$4.43\\times10^4\\,\\text{N}$"
+    },
+    "written-buet-2023-2024-024": {
+      "sourcePages": [
+        10
+      ],
+      "steps": [
+        "At the rated values, $R=V^2/P=220^2/550=88\\,\\Omega$.",
+        "$V_{max}=220+0.01(220)=222.2$ V, so $P_{max}=V_{max}^2/R=(222.2)^2/88=561.055$ W.",
+        "$V_{min}=220-0.01(220)=217.8$ V, so $P_{min}=V_{min}^2/R=(217.8)^2/88=539.055$ W.",
+        "Therefore the maximum and minimum powers are about 561.1 W and 539.1 W."
+      ],
+      "answer": "$561.1\\,\\text{W}$ maximum; $539.1\\,\\text{W}$ minimum"
+    },
+    "written-buet-2023-2024-025": {
+      "sourcePages": [
+        10
+      ],
+      "steps": [
+        "Coincident bright fringes satisfy $n_1\\lambda_1=n_2\\lambda_2$. The integer ratio is $n_1/n_2=5200/6500=4/5$.",
+        "Choose $n_1=4$ for 6500 Å and $n_2=5$ for 5200 Å, the smallest whole-number pair.",
+        "Fringe position is $y=n\\lambda D/a$. Using $n=4$, $\\lambda=6500\\times10^{-10}$ m, $D=1.2$ m, and $a=2\\times10^{-3}$ m gives $y=1.56\\times10^{-3}$ m.",
+        "The first common bright fringe is 1.56 mm from the center."
+      ],
+      "answer": "$1.56\\times10^{-3}\\,\\text{m}$"
+    },
+    "written-buet-2023-2024-026": {
+      "sourcePages": [
+        9
+      ],
+      "steps": [
+        "Efficiency is $\\eta=P_{out}/P_{in}=0.20$, so required input power is $P_{in}=50\\times10^6/0.20=2.5\\times10^8$ W.",
+        "Energy required each day is $E=P_{in}(24)(3600)=2.16\\times10^{13}$ J.",
+        "Each fission releases $200$ MeV $=200\\times10^6(1.602\\times10^{-19})=3.204\\times10^{-11}$ J. Thus $N=E/E_f=6.74\\times10^{23}$ fissions per day.",
+        "Moles consumed are $N/N_A=1.12$ mol. Multiplying by the molar mass 235 g mol$^{-1}$ gives 263 g, or 0.263 kg per day."
+      ],
+      "answer": "$0.2634\\,\\text{kg per day}$"
+    },
+    "written-buet-2023-2024-027": {
+      "sourcePages": [],
+      "steps": [
+        "The supplied booklet has a different satellite problem. Assume the requested force is centripetal force for the speed given in the site question.",
+        "The radius from Earth's center is $r=R+h=(6400+500)$ km $=6.9\\times10^6$ m.",
+        "$F=mv^2/r=50(2000)^2/(6.9\\times10^6)=28.99$ N, or about 29.0 N.",
+        "This speed is not the circular-orbit speed for that altitude. If the question instead asks for gravity at that height, $F=mg[R/(R+h)]^2\\approx421$ N."
+      ],
+      "answer": "$29.0\\,\\text{N}$ centripetal force at the given speed; gravitational force would be about $421\\,\\text{N}$",
+      "adapted": true
+    },
+    "written-buet-2023-2024-028": {
+      "sourcePages": [
+        51
+      ],
+      "steps": [
+        "The electron changes from $n_2=4$ to $n_1=2$. For hydrogen, $1/\\lambda=R_H(1/n_1^2-1/n_2^2)$.",
+        "$1/\\lambda=1.09678\\times10^7(1/2^2-1/4^2)=1.09678\\times10^7(1/4-1/16)$.",
+        "The bracket equals $3/16$, so $\\lambda=16/(3R_H)=4.86\\times10^{-7}$ m $=486$ nm.",
+        "This Balmer line lies in the visible blue-green (cyan) region."
+      ],
+      "answer": "$486\\,\\text{nm}$; blue-green (cyan)"
+    },
+    "written-buet-2023-2024-029": {
+      "sourcePages": [
+        50
+      ],
+      "steps": [
+        "RMS speed is $c_{rms}=\\sqrt{3RT/M}$. Equal speeds require $T_{CO_2}/M_{CO_2}=T_{Cl_2}/M_{Cl_2}$.",
+        "$T_{CO_2}=293\\times44/71=181.58$ K, which is $181.58-273=-91.42^\\circ$C.",
+        "For diffusion, Graham’s law gives $r_{NH_3}/r_X=\\sqrt{M_X/17}$. If $X$ diffuses $2\\sqrt2$ times faster, $r_{NH_3}/r_X=1/(2\\sqrt2)$.",
+        "Square: $M_X/17=1/8$, so $M_X=2.125$ g mol$^{-1}$, approximately the molar mass of hydrogen gas. Thus $X=H_2$."
+      ],
+      "answer": "$181.6\\,\\text{K}$ ($-91.4^\\circ\\text{C}$); $H_2$"
+    },
+    "written-buet-2023-2024-030": {
+      "sourcePages": [
+        51
+      ],
+      "steps": [
+        "Use the steric-number/electron-domain count to assign the central-atom hybridization. The sulfate ion is the counter-ion; consider the central atom in the listed complex separately.",
+        "For $[Cu(NH_3)_4]^{2+}$, four ligand directions form a square-planar arrangement in the booklet’s treatment, giving $dsp^2$ (also written $sp^2d$).",
+        "For $ClO_3^-$, chlorine has three bonding domains and one lone pair: steric number 4, hence $sp^3$.",
+        "For $XeF_6$, xenon has six Xe-F bonds and one lone pair: steric number 7, hence $sp^3d^3$.",
+        "$BCl_3$ has three bonding domains and no lone pairs, so $sp^2$ and trigonal planar. $PCl_5$ has five bonding domains, so $sp^3d$ and trigonal bipyramidal."
+      ],
+      "answer": "$dsp^2$, $sp^3$, $sp^3d^3$; trigonal planar and trigonal bipyramidal"
+    },
+    "written-buet-2023-2024-031": {
+      "sourcePages": [
+        51,
+        52
+      ],
+      "steps": [
+        "(i) Wi-Fi uses microwaves. (ii) Banknote security marks are detected with ultraviolet light. (iii) Optical-fibre communication uses infrared light. (iv) MRI uses radiofrequency waves.",
+        "UV photons are absorbed by fluorescent security ink, exciting its molecules to higher energy states.",
+        "As the molecules return to lower states, they emit visible light at characteristic wavelengths. The bright fluorescent pattern reveals the authentic security mark.",
+        "Therefore the spectrum regions are microwave, UV, IR, and radio wave, respectively; counterfeit detection uses UV-induced fluorescence."
+      ],
+      "answer": "Microwave; UV; IR; radio wave. UV-excited fluorescence identifies security marks."
+    },
+    "written-buet-2023-2024-032": {
+      "sourcePages": [
+        51
+      ],
+      "steps": [
+        "Aspirin is acetylsalicylic acid: $o$-$CH_3COO-C_6H_4-COOH$, molecular formula $C_9H_8O_4$.",
+        "Benzophenone is two phenyl groups attached to a carbonyl: $(C_6H_5)_2C=O$.",
+        "Acetanilide is $C_6H_5-NH-CO-CH_3$. Salicylaldehyde is ortho-hydroxybenzaldehyde, $o$-$HOC_6H_4-CHO$.",
+        "Polystyrene is formed from styrene; its repeating unit is $[-CH_2-CH(C_6H_5)-]_n$."
+      ],
+      "answer": "See formulas in the worked steps."
+    },
+    "written-buet-2023-2024-033": {
+      "sourcePages": [
+        50
+      ],
+      "steps": [
+        "Match each food with the preservative appropriate in the provided list.",
+        "Crop seed — gamma rays: irradiation suppresses insects and microorganisms without leaving a chemical residue.",
+        "Soft drinks — sodium benzoate; fruit juice — vitamin C (ascorbic acid); hilsha fish — sodium chloride.",
+        "Meat — sodium nitrate. The completed matches are (a) gamma rays, (b) sodium benzoate, (c) vitamin C, (d) sodium chloride, (e) sodium nitrate."
+      ],
+      "answer": "(a) γ-ray; (b) sodium benzoate; (c) vitamin C; (d) sodium chloride; (e) sodium nitrate"
+    },
+    "written-buet-2023-2024-034": {
+      "sourcePages": [
+        51
+      ],
+      "steps": [
+        "The molar mass of aluminium is 27 g mol$^{-1}$. For 20 tonnes, $m=20\\times10^6$ g and $n_{Al}=m/M=20\\times10^6/27$ mol.",
+        "At the cathode, $Al^{3+}+3e^-\\rightarrow Al$, so 3 mol of electrons are needed per mole of aluminium. Required charge is $Q=3n_{Al}F$.",
+        "$Q=3(20\\times10^6/27)(96500)=2.14\\times10^{11}$ C. In Faradays, $Q/F=2.22\\times10^6$ F.",
+        "Four operating hours are $4\\times3600=14400$ s. Current is $I=Q/t=(2.14\\times10^{11})/14400=1.49\\times10^7$ A.",
+        "Required electricity is $\\boxed{2.22\\times10^6\\,F}$, corresponding to an average current of $\\boxed{1.49\\times10^7\\,A}$ over 4 h."
+      ],
+      "answer": "$2.22\\times10^6\\,\\text{F}$; $1.49\\times10^7\\,\\text{A}$ for 4 h",
+      "adapted": true
+    },
+    "written-buet-2023-2024-035": {
+      "sourcePages": [
+        50,
+        52
+      ],
+      "steps": [
+        "Let $x$ mol of $PCl_5$ form. The reaction is $PCl_3+Cl_2\\rightleftharpoons PCl_5$. Initially: $0.5,0.5,0$ mol.",
+        "The mole changes are $-x,-x,+x$, so equilibrium moles are $0.5-x,0.5-x,x$. In a 5 L vessel the corresponding concentrations are each divided by 5.",
+        "$K_c=[PCl_5]/([PCl_3][Cl_2])=(x/5)/[((0.5-x)/5)^2)=49$.",
+        "Simplify: $5x/(0.5-x)^2=49$, so $49x^2-54x+12.25=0$. The roots are approximately $x=0.3195$ and $x=0.7825$; the latter is impossible because it exceeds the initial 0.5 mol.",
+        "Thus $n(PCl_5)=0.3195$ mol and $n(PCl_3)=n(Cl_2)=0.5-0.3195=0.1805$ mol each."
+      ],
+      "answer": "$PCl_5: 0.3195$ mol; $PCl_3$ and $Cl_2: 0.1805$ mol each"
+    },
+    "written-buet-2023-2024-036": {
+      "sourcePages": [
+        52
+      ],
+      "steps": [
+        "Write the subshells in increasing energy order (Aufbau filling), respecting capacities: $s^2,p^6,d^{10}$.",
+        "$Sr$ ($Z=38$): $1s^22s^22p^63s^23p^64s^23d^{10}4p^65s^2=[Kr]5s^2$.",
+        "$Sn$ ($Z=50$): $[Kr]5s^24d^{10}5p^2$. $In$ ($Z=49$): $[Kr]5s^24d^{10}5p^1$.",
+        "$Ga$ ($Z=31$): $[Ar]4s^23d^{10}4p^1$. $Cs$ ($Z=55$): $[Xe]6s^1$.",
+        "These configurations place the last electron in the subshell shown after the noble-gas core."
+      ],
+      "answer": "$Sr:[Kr]5s^2$; $Sn:[Kr]4d^{10}5s^25p^2$; $In:[Kr]4d^{10}5s^25p^1$; $Ga:[Ar]3d^{10}4s^24p^1$; $Cs:[Xe]6s^1$"
+    },
+    "written-buet-2023-2024-037": {
+      "sourcePages": [
+        51
+      ],
+      "steps": [
+        "In acidic solution, permanganate oxidizes iron(II) according to $MnO_4^-+5Fe^{2+}+8H^+\\rightarrow Mn^{2+}+5Fe^{3+}+4H_2O$. Thus 1 mol $KMnO_4$ reacts with 5 mol $Fe^{2+}$.",
+        "$n_{KMnO_4}=MV=(0.021502)(0.0385)=8.2783\\times10^{-4}$ mol.",
+        "Then $n_{Fe}=5n_{KMnO_4}=4.1392\\times10^{-3}$ mol, and $m_{Fe}=nM=(4.1392\\times10^{-3})(55.85)=0.23117$ g.",
+        "The ore sample is 0.385 g. Iron percentage is $(0.23117/0.385)\\times100=\\boxed{60.05\\%}$."
+      ],
+      "answer": "$60.05\\%$"
+    },
+    "written-buet-2023-2024-038": {
+      "sourcePages": [
+        50
+      ],
+      "steps": [
+        "(i) Friedel-Crafts alkylation: benzene reacts with $CH_3Cl$ using dry $AlCl_3$ at about 60°C to give toluene: $C_6H_6+CH_3Cl\\xrightarrow{AlCl_3}C_6H_5CH_3+HCl$.",
+        "The benzylic side chain is chlorinated under UV light: $C_6H_5CH_3+Cl_2\\xrightarrow{UV}C_6H_5CH_2Cl+HCl$.",
+        "(ii) Benzaldehyde has no alpha hydrogen, so concentrated $NaOH$ causes the Cannizzaro disproportionation: $2C_6H_5CHO+NaOH\\rightarrow C_6H_5COONa+C_6H_5CH_2OH$.",
+        "The products are benzyl chloride in (i), and sodium benzoate plus benzyl alcohol in (ii)."
+      ],
+      "answer": "Friedel–Crafts methylation, then benzylic chlorination; Cannizzaro products are sodium benzoate and benzyl alcohol."
+    },
+    "written-buet-2023-2024-039": {
+      "sourcePages": [
+        52
+      ],
+      "steps": [
+        "Dissolution is $Ca(OH)_2(s)\\rightleftharpoons Ca^{2+}(aq)+2OH^-(aq)$. Let molar solubility be $S$ mol L$^{-1}$.",
+        "At equilibrium, $[Ca^{2+}]=S$ and $[OH^-]=2S$. Therefore $K_{sp}=[Ca^{2+}][OH^-]^2=S(2S)^2=4S^3$.",
+        "$5.5\\times10^{-6}=4S^3$, so $S=(5.5\\times10^{-6}/4)^{1/3}=0.0111$ mol L$^{-1}$.",
+        "Since 1 mol L$^{-1}$ equals 1 kmol m$^{-3}$, the requested values are both $\\boxed{0.0111}$ in their respective units."
+      ],
+      "answer": "$0.0111\\,\\text{mol L}^{-1}=0.0111\\,\\text{kmol m}^{-3}$",
+      "adapted": true
+    },
+    "written-buet-2023-2024-040": {
+      "sourcePages": [
+        50,
+        51
+      ],
+      "steps": [
+        "(a) A butyl substituent is attached to a cyclopentane ring: 1-butylcyclopentane.",
+        "(b) The amino group is at position 1 and nitro at position 4: 4-nitroaniline.",
+        "(c) The structure is DDT: 1,1,1-trichloro-2,2-bis(4-chlorophenyl)ethane.",
+        "(d) The chain is $CH_2=CH-CH(Ph)-OH$ as drawn: 3-phenylprop-2-en-1-ol. (e) The ester is methyl 2-phenylethanoate."
+      ],
+      "answer": "(a) 1-butylcyclopentane; (b) 4-nitroaniline; (c) DDT; (d) 3-phenylprop-2-en-1-ol; (e) methyl 2-phenylethanoate"
+    }
+  }
+}

@@ -17,4 +17,5 @@ async function getJSON(url) {
 
 export const loadIndex = () => getJSON("data/built/index.json");
 export const loadExam = file => getJSON(`data/built/${file}`);
+export const loadSolutions = (university, year) => getJSON(`data/solutions/${university}/${year}.json`);
 export const slugOf = e => (e.unit ? `${e.year}-${e.unit}` : e.year);

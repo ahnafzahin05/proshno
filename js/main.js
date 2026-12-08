@@ -1,5 +1,5 @@
 // js/main.js
-import { loadIndex, loadExam, slugOf } from "./api.js";
+import { loadIndex, loadExam, loadSolutions, slugOf } from "./api.js";
 import { state } from "./state.js";
 import { filterQuestions, subjectsPresent } from "./filters.js";
 import { buildSidebar, markActive, buildChips, h, TYPE_LABELS } from "./ui.js";
@@ -126,6 +126,7 @@ async function route() {
 
   scrollStarted = false;
   let exam;
+  let solutionMap = {};
   try {
     if (isUniversityView) {
       const exams = await Promise.all(universityExams.map(item => loadExam(item.file)));
@@ -136,7 +137,14 @@ async function route() {
         title: `${uni} · All years`,
         questions: exams.flatMap(item => item.questions),
       };
-    } else exam = await loadExam(entry.file);
+    } else {
+      const examPromise = loadExam(entry.file);
+      const solutionsPromise = type === "written" && uni === "BUET" && ["2021-2022", "2022-2023", "2023-2024"].includes(entry.year)
+        ? loadSolutions(uni, entry.year).catch(() => null)
+        : Promise.resolve(null);
+      [exam, solutionMap] = await Promise.all([examPromise, solutionsPromise]);
+      solutionMap = solutionMap?.solutions ?? {};
+    }
   }
   catch { return showStatus("Could not load this exam."); }
   if (hash !== location.hash) return;          // user already clicked elsewhere
@@ -144,6 +152,7 @@ async function route() {
 
   showStatus("");
   state.exam = exam;
+  state.solutions = solutionMap;
   state.subject = "all";
   state.search = "";
   searchEl.value = "";
@@ -167,7 +176,7 @@ async function route() {
 
 function draw() {
   filteredQuestions = filterQuestions(state.exam.questions, state);
-  renderedCount = renderQuestions(filteredQuestions, listEl, { limit: PAGE_SIZE });
+  renderedCount = renderQuestions(filteredQuestions, listEl, { limit: PAGE_SIZE, solutions: state.solutions });
   syncQuestionCount();
   moreObserver?.unobserve(moreWrap);
   moreWrap.hidden = renderedCount >= filteredQuestions.length;
@@ -177,7 +186,7 @@ function draw() {
 function loadNextBatch() {
   if (renderedCount >= filteredQuestions.length) return;
   renderedCount = renderQuestions(filteredQuestions, listEl, {
-    start: renderedCount, limit: PAGE_SIZE, append: true,
+    start: renderedCount, limit: PAGE_SIZE, append: true, solutions: state.solutions,
   });
   syncQuestionCount();
   moreWrap.hidden = renderedCount >= filteredQuestions.length;

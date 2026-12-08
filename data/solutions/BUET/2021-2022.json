@@ -1,0 +1,436 @@
+{
+  "university": "BUET",
+  "year": "2021-2022",
+  "language": "en",
+  "attribution": "Translated from the supplied Bangla solution booklet. Steps follow the booklet where its worked question matches the displayed Proshno question.",
+  "solutions": {
+    "written-buet-2021-2022-012": {
+      "sourcePages": [
+        14
+      ],
+      "steps": [
+        "From the figure, the boat's velocity $v_b=10$ m s$^{-1}$ makes angle $37^\\circ$ with the current. The across-river component is $v_b\\sin37^\\circ$.",
+        "For width $AB=36$ m, the time to cross is $t=36/(10\\sin37^\\circ)=5.98$ s. Its travel distance through the water is $AC=v_bt=59.81$ m.",
+        "The booklet's geometric construction gives $BC=\\sqrt{AC^2-AB^2}=\\sqrt{59.81^2-36^2}=47.76$ m for the boat's cross-river path component.",
+        "To reach B directly, the boat must aim upstream so its upstream velocity component cancels the current: $v_b\\cos\\alpha=-v_r$. Thus $\\cos\\alpha=-3/10$ and $\\alpha=107.46^\\circ$ from the current direction.",
+        "The source geometry reports $BC=47.76$ m. If the stated 10 m s$^{-1}$ is speed relative to the water and BC means actual ground drift, the current adds $v_rt$; the prompt/diagram convention should be checked."
+      ],
+      "answer": "$BC\\approx65.7$ m for the shown heading; steer at $107.46^\\circ$ to make a direct crossing",
+      "adapted": true
+    },
+    "written-buet-2021-2022-013": {
+      "sourcePages": [
+        14
+      ],
+      "steps": [
+        "The total mass is 3 kg and the mass ratio is $1:1:3$, so the pieces have masses $0.6$, $0.6$, and $1.8$ kg.",
+        "The two lighter pieces move at right angles, each at $18\\,\\text{m s}^{-1}$. Choose their directions as perpendicular $+x$ and $+y$ axes.",
+        "Initial momentum was zero. Conservation of momentum gives $0.6(18\\hat i)+0.6(18\\hat j)+1.8\\vec v_3=0$.",
+        "So $\\vec v_3=-6\\hat i-6\\hat j\\,\\text{m s}^{-1}$. Its speed is $\\sqrt{6^2+6^2}=\\boxed{6\\sqrt2\\,\\text{m s}^{-1}}$.",
+        "The heavier piece moves opposite the resultant of the two lighter pieces, at $225^\\circ$ from the $+x$ axis (or $45^\\circ$ into the opposite quadrant)."
+      ],
+      "answer": "$6\\sqrt2\\,\\text{m s}^{-1}$ opposite the resultant momentum of the lighter pieces"
+    },
+    "written-buet-2021-2022-014": {
+      "sourcePages": [],
+      "steps": [
+        "Convert speed: $54\\,\\text{km h}^{-1}=15\\,\\text{m s}^{-1}$. For safe banking, $\\tan\\theta=v^2/(rg)$.",
+        "With $r=500$ m, $g=9.8\\,\\text{m s}^{-2}$, $\\tan\\theta=225/(500\\times9.8)=0.04592$.",
+        "The rail separation is 1 m, so the height difference is $h=1\\tan\\theta=0.04592$ m.",
+        "Therefore the outer rail should be about $\\boxed{4.59\\,\\text{cm}}$ above the inner rail."
+      ],
+      "answer": "$4.59$ cm"
+    },
+    "written-buet-2021-2022-015": {
+      "sourcePages": [
+        15
+      ],
+      "steps": [
+        "The pressure from a 10 cm mercury column is $\\Delta p=\\rho gh=(13600)(9.8)(0.10)=13328$ Pa.",
+        "Each beat pumps $75\\,\\text{cc}=75\\times10^{-6}\\,\\text{m}^3$. At 80 beats per minute, the flow rate is $Q=75\\times10^{-6}(80/60)=1.00\\times10^{-4}\\,\\text{m}^3\\text{s}^{-1}$.",
+        "Hydraulic power is $P=\\Delta p\\,Q=13328(1.00\\times10^{-4})$.",
+        "Thus the heart's power is $\\boxed{1.33\\,\\text{W}}$."
+      ],
+      "answer": "$1.33\\,\\text{W}$"
+    },
+    "written-buet-2021-2022-016": {
+      "sourcePages": [],
+      "steps": [
+        "For SHM, total energy is $E=\\frac12m\\omega^2A^2$ and potential energy at displacement $x$ is $U=\\frac12m\\omega^2x^2$.",
+        "Half potential and half kinetic energy means $U=E/2$, so $x^2/A^2=1/2$, or $|x|=A/\\sqrt2$.",
+        "Starting at equilibrium, $x=A\\sin(\\omega t)$. With $T=4$ s, $\\omega=2\\pi/T=\\pi/2$.",
+        "The first time is when $\\sin(\\omega t)=1/\\sqrt2$, i.e. $\\omega t=\\pi/4$. Therefore $t=(\\pi/4)/(\\pi/2)=\\boxed{0.5\\,\\text{s}}$."
+      ],
+      "answer": "$0.5$ s"
+    },
+    "written-buet-2021-2022-017": {
+      "sourcePages": [],
+      "steps": [
+        "Helium has molar mass $4\\,\\text{g mol}^{-1}$, so $n=20/4=5$ mol.",
+        "Use the ideal-gas equation $PV=nRT$ and solve for temperature: $T=PV/(nR)$.",
+        "Substitute $P=1.5\\times10^5$ Pa, $V=0.12\\,\\text{m}^3$, $n=5$ mol, and $R=8.314\\,\\text{J mol}^{-1}\\text{K}^{-1}$.",
+        "$T=(1.5\\times10^5)(0.12)/(5\\times8.314)=\\boxed{433\\,\\text{K}}$ approximately."
+      ],
+      "answer": "$433\\,\\text{K}$"
+    },
+    "written-buet-2021-2022-018": {
+      "sourcePages": [],
+      "steps": [
+        "The question text in the built question bank ends after listing the engine temperatures, fuel specific heats, and 10 g working substances; it does not state what quantity is being asked for or provide the remaining condition.",
+        "Those data alone do not define a unique calculation. Please restore the omitted last line or figure from the original question before publishing a numerical solution."
+      ],
+      "answer": "The displayed question is incomplete; a unique answer cannot be determined."
+    },
+    "written-buet-2021-2022-019": {
+      "sourcePages": [],
+      "steps": [
+        "For a wire under tensile force $F=mg$, extension is $\\Delta L=FL/(AY)$, where $A=\\pi d^2/4$.",
+        "For equal material, equal length, and equal suspended mass, $\\Delta L\\propto1/A\\propto1/d^2$.",
+        "With diameters 2 mm and 4 mm, $\\Delta L_{2}/\\Delta L_{4}=(4/2)^2=4$.",
+        "The text currently displayed does not include the actual requested quantity or enough length information for absolute extensions. Under the equal-length assumption, the thinner wire extends four times as much."
+      ],
+      "answer": "Extension ratio (2 mm wire : 4 mm wire) = $4:1$ under equal length and load",
+      "adapted": true
+    },
+    "written-buet-2021-2022-020": {
+      "sourcePages": [],
+      "steps": [
+        "Read the source polarities from the long battery plates: take $V_B=0$. The left source makes $V_A=+2$ V. The 6 V source makes $V_C=-6$ V, and the right 4 V source makes $V_D=-2$ V.",
+        "Let the central crossing node have potential $V_O$. From the diagram, the four branch resistances to $O$ are $R_{AO}=3\\,\\Omega$, $R_{BO}=4\\,\\Omega$, $R_{OC}=6\\,\\Omega$, and $R_{OD}=2\\,\\Omega$.",
+        "Apply Kirchhoff’s current law at $O$: $(V_O-V_A)/3+(V_O-V_B)/4+(V_O-V_C)/6+(V_O-V_D)/2=0$.",
+        "Substitute node voltages: $(V_O-2)/3+V_O/4+(V_O+6)/6+(V_O+2)/2=0$. Multiply by 12: $4(V_O-2)+3V_O+2(V_O+6)+6(V_O+2)=0$.",
+        "Thus $15V_O+16=0$, so $V_O=-16/15=-1.067$ V. Branch currents are $I_{AO}=(2-V_O)/3=1.022$ A, $I_{BO}=(0-V_O)/4=0.267$ A, $I_{OC}=(V_O+6)/6=0.822$ A, and $I_{OD}=(V_O+2)/2=0.467$ A.",
+        "At C, current entering from the two adjacent resistive branches is $I_{OC}+I_{OD}=0.822+0.467=1.289$ A. By KCL this exits through the only remaining branch, the 6 V battery, from C to B. At B it splits into $1.022$ A toward A and $0.267$ A through the $4\\,\\Omega$ branch, confirming KCL.",
+        "The terminal voltage is fixed by the ideal sources: $V_{AD}=V_A-V_D=2-(-2)=\\boxed{4\\,\\text{V}}$. The current through the 6 V source is $\\boxed{1.29\\,\\text{A}}$ from C to B."
+      ],
+      "answer": "Current through 6 V source: 1.29 A from C to B; V_AD = 4 V",
+      "adapted": true
+    },
+    "written-buet-2021-2022-021": {
+      "sourcePages": [],
+      "steps": [
+        "For Young's double-slit experiment, fringe spacing is $\\beta=\\lambda D/d$.",
+        "Rearrange: $\\lambda=\\beta d/D$.",
+        "Use $\\beta=0.295\\,\\text{mm}=2.95\\times10^{-4}$ m, $d=2.0\\,\\text{mm}=2.0\\times10^{-3}$ m, and $D=1.0$ m.",
+        "$\\lambda=(2.95\\times10^{-4})(2.0\\times10^{-3})/1=5.90\\times10^{-7}$ m, so $\\boxed{590\\,\\text{nm}}$."
+      ],
+      "answer": "$590$ nm"
+    },
+    "written-buet-2021-2022-022": {
+      "sourcePages": [],
+      "steps": [
+        "Length contraction gives $L=L_0\\sqrt{1-v^2/c^2}$. With proper meter-scale length $L_0=1$ m and relativistic length $L=0.60$ m, $\\sqrt{1-v^2/c^2}=0.60$.",
+        "Thus $v/c=\\sqrt{1-0.60^2}=0.80$.",
+        "Relativistic momentum is $p=\\gamma m_0v$ and total energy is $E=\\gamma m_0c^2$, so $E=pc^2/v=pc/\\beta$.",
+        "Given $p=8\\,\\text{J}/c$ and $\\beta=0.80$, $E=8/0.8=\\boxed{10\\,\\text{J}}$."
+      ],
+      "answer": "$10$ J"
+    },
+    "written-buet-2021-2022-023": {
+      "sourcePages": [
+        14
+      ],
+      "steps": [
+        "For a common-emitter transistor, $\\beta=I_C/I_B$ and $I_E=I_C+I_B$.",
+        "The common-base current gain is $\\alpha=I_C/I_E$.",
+        "Since $I_C=\\beta I_B$, $\\alpha=\\beta I_B/(\\beta I_B+I_B)=\\beta/(\\beta+1)$.",
+        "With $\\beta=100$, $\\alpha=100/101=\\boxed{0.9901}$."
+      ],
+      "answer": "$0.9901$"
+    },
+    "written-buet-2021-2022-024": {
+      "sourcePages": [
+        14
+      ],
+      "steps": [
+        "Read the circuit as a network of NAND gates. The first gate forms $\\overline{AB}$; the middle gates combine the input and that term to create $\\overline{A\\bar B}$ and $\\overline{\\bar A B}$.",
+        "The final NAND output simplifies to $Y=\\bar A B+A\\bar B=A\\oplus B$.",
+        "Evaluate each input pair: for $(A,B)=(0,0)$, $Y=0$; $(0,1)$, $Y=1$; $(1,0)$, $Y=1$; $(1,1)$, $Y=0$."
+      ],
+      "answer": "Truth table output: 00→0, 01→1, 10→1, 11→0 ($A\\oplus B$)"
+    },
+    "written-buet-2021-2022-025": {
+      "sourcePages": [
+        55
+      ],
+      "steps": [
+        "Neutralize vinegar's acetic acid with sodium hydroxide: $CH_3COOH+NaOH\\rightarrow CH_3COONa+H_2O$.",
+        "Heat sodium acetate with arsenic trioxide. The characteristic cacodyl oxide forms: $4CH_3COONa+As_2O_3\\xrightarrow{\\Delta}(CH_3)_2As-O-As(CH_3)_2+2Na_2CO_3$.",
+        "For food preservation, acetic acid partially ionizes: $CH_3COOH\\rightleftharpoons CH_3COO^-+H^+$. The acidic medium inhibits microorganisms; the displayed question requests the chemical equation only."
+      ],
+      "answer": "The acetic-acid reactions and cacodyl-oxide confirmation are shown above."
+    },
+    "written-buet-2021-2022-026": {
+      "sourcePages": [
+        54
+      ],
+      "steps": [
+        "Molar mass of $NH_4Cl=14+4+35.5=53.5\\,\\text{g mol}^{-1}$. Thus 53.45 mg in 1 L is approximately $1.00\\times10^{-3}$ mol L$^{-1}$ ammonium chloride.",
+        "Given $K_a(NH_4^+)=10^{-9.26}$, $pK_a=9.26$ and $pK_b(NH_3)=14-9.26=4.74$.",
+        "At pH 8, $pOH=14-8=6$. The buffer equation is $pOH=pK_b+\\log([NH_4^+]/[NH_3])$.",
+        "Thus $[NH_4^+]/[NH_3]=10^{6-4.74}=10^{1.26}=18.2$.",
+        "The dissolved ammonium chloride supplies $[NH_4^+]\\approx0.999\\times10^{-3}$ M. Hence $[NH_3]=(0.999\\times10^{-3})/18.2=5.49\\times10^{-5}$ M."
+      ],
+      "answer": "$[NH_3]\\approx5.2\\times10^{-5}$ M; $[NH_4^+]\\approx9.48\\times10^{-4}$ M"
+    },
+    "written-buet-2021-2022-027": {
+      "sourcePages": [
+        55,
+        56
+      ],
+      "steps": [
+        "(a) Use $PV=nRT$ for sulfur dioxide. Convert $V=450$ mL to 0.450 L, $P=98.66$ kPa, and $T=300$ K.",
+        "$n=PV/(RT)=(98.66\\times0.450)/(8.314\\times300)=0.0178$ mol.",
+        "Molar mass of $SO_2$ is $32+2(16)=64$ g mol$^{-1}$, so $m=0.0178(64)=\\boxed{1.14\\,\\text{g}}$.",
+        "(b) Partial pressure at fixed total pressure is proportional to mole fraction. The gas amounts are $n_{CH_4}=16/16=1$ mol, $n_{N_2}=14/28=0.5$ mol, and $n_{CO_2}=44/44=1$ mol.",
+        "The total is 2.5 mol. Nitrogen has the smallest mole fraction, $0.5/2.5=0.20$, and hence the smallest partial pressure: $p_{N_2}=0.20(1\\,\\text{atm})=0.20$ atm."
+      ],
+      "answer": "(a) $1.14$ g $SO_2$; (b) $N_2$ has the least partial pressure"
+    },
+    "written-buet-2021-2022-028": {
+      "sourcePages": [
+        55
+      ],
+      "steps": [
+        "Invertase hydrolyzes sucrose into glucose and fructose: $C_{12}H_{22}O_{11}+H_2O\\xrightarrow{invertase}C_6H_{12}O_6+C_6H_{12}O_6$.",
+        "Zymase ferments the two hexose sugars: $2C_6H_{12}O_6\\xrightarrow{zymase}4C_2H_5OH+4CO_2$ (equivalently, each glucose gives 2 ethanol and 2 carbon dioxide).",
+        "Acetobacter oxidizes ethanol in oxygen: $C_2H_5OH+O_2\\xrightarrow{Acetobacter}CH_3COOH+H_2O$.",
+        "Therefore $A$ and $B$ are glucose and fructose; $X$ and $Y$ are ethanol and carbon dioxide (the alcohol is the substrate in the final step); $Z$ is acetic acid, the acid in vinegar."
+      ],
+      "answer": "$Z=CH_3COOH$ (acetic acid)"
+    },
+    "written-buet-2021-2022-029": {
+      "sourcePages": [
+        55
+      ],
+      "steps": [
+        "Add excess aqueous ammonia, a basic reagent, to each unknown. Both can initially form a hydroxide precipitate.",
+        "For zinc: $Zn^{2+}+2NH_4OH\\rightarrow Zn(OH)_2(s)+2NH_4^+$. In excess ammonia, zinc hydroxide dissolves by complex formation: $Zn(OH)_2+4NH_3\\rightleftharpoons[Zn(NH_3)_4]^{2+}+2OH^-$.",
+        "For calcium: $Ca^{2+}+2NH_4OH\\rightarrow Ca(OH)_2(s)+2NH_4^+$. The calcium hydroxide does not dissolve appreciably in excess ammonia.",
+        "Thus the sample whose precipitate dissolves in excess ammonia contains $Zn^{2+}$; the persistent precipitate identifies $Ca^{2+}$."
+      ],
+      "answer": "Excess $NH_3/NH_4OH$: zinc hydroxide dissolves; calcium hydroxide remains."
+    },
+    "written-buet-2021-2022-030": {
+      "sourcePages": [
+        55
+      ],
+      "steps": [
+        "At equilibrium, ammonia is 16.0% of the gas mixture at total pressure 20.0 atm, so $p_{NH_3}=0.16(20.0)=3.20$ atm.",
+        "Assume the reactants were initially mixed in the stoichiometric ratio required by $\\frac12N_2+\\frac32H_2\\rightleftharpoons NH_3$. The remaining reactant partial-pressure ratio is then $p_{H_2}:p_{N_2}=3:1$.",
+        "The remaining 84% of total pressure is 16.8 atm. Therefore $p_{N_2}=4.2$ atm and $p_{H_2}=12.6$ atm.",
+        "$K_p=p_{NH_3}/(p_{N_2}^{1/2}p_{H_2}^{3/2})=3.2/[\\sqrt{4.2}(12.6)^{3/2}]$.",
+        "This gives $K_p\\approx\\boxed{0.0156\\,\\text{atm}^{-1}}$ under that stoichiometric-feed assumption. The displayed question omits the initial composition, so this assumption is needed."
+      ],
+      "answer": "$K_p\\approx0.0156\\,\\text{atm}^{-1}$, assuming stoichiometric reactant feed",
+      "adapted": true
+    },
+    "written-buet-2021-2022-031": {
+      "sourcePages": [
+        55
+      ],
+      "steps": [
+        "The balanced process is $2H_2S(g)+SO_2(g)\\rightarrow3S(s)+2H_2O(g)$. Thus 2 mol of $H_2S$ produce 3 mol of sulfur atoms.",
+        "Find the initial amount of hydrogen sulfide using $n=PV/(RT)$: $n=(0.95)(10)/(0.0821)(290)=0.399$ mol.",
+        "From the stoichiometric ratio, $n_S=(3/2)(0.399)=0.5985$ mol.",
+        "With $M_S=32\\,\\text{g mol}^{-1}$, $m_S=0.5985(32)=\\boxed{19.15\\,\\text{g}}$."
+      ],
+      "answer": "$19.15$ g sulfur"
+    },
+    "written-buet-2021-2022-032": {
+      "sourcePages": [
+        55
+      ],
+      "steps": [
+        "Test each sample with Tollens' reagent. Formaldehyde gives a silver mirror; ethanol and acetone do not. This identifies $HCHO$.",
+        "Use the iodoform test on the two remaining samples. Ethanol gives a yellow $CHI_3$ precipitate after oxidation under the test conditions; acetone also gives a yellow precipitate because it is a methyl ketone.",
+        "To distinguish those two with a second selective test, add sodium metal: ethanol releases hydrogen gas, while acetone does not.",
+        "Reactions: $2C_2H_5OH+2Na\\rightarrow2C_2H_5ONa+H_2\\uparrow$; acetone has no such reaction. (The supplied booklet's neighboring example uses aldehyde/iodoform tests for a different pair.)"
+      ],
+      "answer": "Tollens identifies $HCHO$; sodium distinguishes ethanol from acetone."
+    },
+    "written-buet-2021-2022-033": {
+      "sourcePages": [
+        55
+      ],
+      "steps": [
+        "Oxidation at the graphite/lithium-carbon anode: $LiC_6\\rightarrow C_6+Li^++e^-$.",
+        "Reduction at the cobalt-oxide cathode: $CoO_2+Li^++e^-\\rightarrow LiCoO_2$.",
+        "Adding the half-reactions cancels $Li^+$ and the electron, giving the stated overall cell reaction.",
+        "For one mole of electrons, $\\Delta G=-nFE=-1(96485)(3.70)=-3.57\\times10^5$ J mol$^{-1}$, or $\\boxed{-357\\,\\text{kJ mol}^{-1}}$.",
+        "Because $\\Delta G<0$, the reaction is spontaneous under standard conditions."
+      ],
+      "answer": "$\\Delta G^\\circ\\approx-357\\,\\text{kJ mol}^{-1}$; spontaneous"
+    },
+    "written-buet-2021-2022-034": {
+      "sourcePages": [
+        56
+      ],
+      "steps": [
+        "A hydrocarbon with formula $C_8H_{10}$ that yields two mononitration isomers is ethylbenzene. The ethyl group directs electrophilic substitution to the ortho and para positions.",
+        "The nitrating mixture generates the electrophile $NO_2^+$ from nitric acid in sulfuric acid.",
+        "The ring undergoes substitution: $C_6H_5CH_2CH_3+HNO_3\\xrightarrow{H_2SO_4}o$-nitroethylbenzene $+p$-nitroethylbenzene $+H_2O$.",
+        "The products are $o$-$C_2H_5C_6H_4NO_2$ and $p$-$C_2H_5C_6H_4NO_2$."
+      ],
+      "answer": "Ethylbenzene; ortho- and para-nitroethylbenzene"
+    },
+    "written-buet-2021-2022-035": {
+      "sourcePages": [
+        56
+      ],
+      "steps": [
+        "(a) $p$-nitrochlorobenzene + $NaOCH_3\\rightarrow p$-nitroanisole + $NaCl$: nucleophilic aromatic substitution.",
+        "(b) Toluene + $Cl_2\\xrightarrow{AlCl_3}$ chlorotoluene + HCl: electrophilic aromatic substitution.",
+        "(c) 2-propanol $\\xrightarrow{H^+}$ propene + water: elimination (dehydration).",
+        "(d) Acetone + HCN gives a cyanohydrin: nucleophilic addition to the carbonyl group.",
+        "(e) Propene + $Br_2$ gives 1,2-dibromopropane: addition across the carbon-carbon double bond."
+      ],
+      "answer": "(a) nucleophilic substitution; (b) electrophilic substitution; (c) elimination; (d) nucleophilic addition; (e) addition"
+    },
+    "written-buet-2021-2022-036": {
+      "sourcePages": [
+        56
+      ],
+      "steps": [
+        "After mixing, the total volume is $50+30=80$ mL.",
+        "$[Ca^{2+}]=[CaCl_2]_{initial}(50/80)=6.0\\times10^{-3}(50/80)=3.75\\times10^{-3}$ M.",
+        "$[F^-]=[NaF]_{initial}(30/80)=0.04(30/80)=0.015$ M.",
+        "For $CaF_2$, $Q_{sp}=[Ca^{2+}][F^-]^2=(3.75\\times10^{-3})(0.015)^2=8.44\\times10^{-7}$.",
+        "Since $Q_{sp}=8.44\\times10^{-7}>K_{sp}=4.0\\times10^{-11}$, the mixture is supersaturated and $CaF_2$ precipitates."
+      ],
+      "answer": "Yes. $CaF_2$ precipitates."
+    },
+    "written-buet-2021-2022-037": {
+      "sourcePages": [],
+      "steps": [
+        "At constant pressure and fixed container conditions, the ideal gas relation gives $n\\propto1/T$.",
+        "Initial moles: $n_1=18.5/44=0.42045$ mol at $T_1=300.15$ K. Final temperature is $T_2=310.15$ K.",
+        "Moles remaining are $n_2=n_1(T_1/T_2)=0.42045(300.15/310.15)=0.4069$ mol.",
+        "Moles that escaped are $n_1-n_2=\\boxed{0.0136\\,\\text{mol}}$ approximately."
+      ],
+      "answer": "$0.0136$ mol escaped"
+    },
+    "written-buet-2021-2022-001": {
+      "sourcePages": [
+        98
+      ],
+      "steps": [
+        "Compute $\\lambda I-A=\\begin{bmatrix}\\lambda&-1&0\\\\0&\\lambda&-1\\\\-1&0&\\lambda\\end{bmatrix}$.",
+        "Its determinant is $\\lambda^3-1=(\\lambda-1)(\\lambda^2+\\lambda+1)$, so the characteristic equation is $\\lambda^3-1=0$.",
+        "Direct multiplication gives $A^2=\\begin{bmatrix}0&0&1\\\\1&0&0\\\\0&1&0\\end{bmatrix}$ and $A^3=I$.",
+        "Since $12=3(4)$, $A^{12}=(A^3)^4=I$."
+      ],
+      "answer": "$A^{12}=I_3$"
+    },
+    "written-buet-2021-2022-002": {
+      "sourcePages": [
+        100
+      ],
+      "steps": [
+        "The graph is $y=x$ on $0\\le x\\le2$ and $y=4-x$ on $2\\le x\\le4$. It forms a triangle of base 4 and height 2, total area 4.",
+        "A horizontal line $y=k$ divides the area into equal parts. The small triangle above it has vertical height $2-k$ and horizontal base $4-2k$.",
+        "Its area is $\\frac12(4-2k)(2-k)=(2-k)^2$. Half the full area is 2, so $(2-k)^2=2$.",
+        "Because $0\\le k\\le2$, choose $2-k=\\sqrt2$. Therefore $\\boxed{k=2-\\sqrt2}$."
+      ],
+      "answer": "$2-\\sqrt2$"
+    },
+    "written-buet-2021-2022-003": {
+      "sourcePages": [
+        99
+      ],
+      "steps": [
+        "Rewrite the first line as $y=-(a-1)x+a$, so its slope is $m_1=-(a-1)=1-a$.",
+        "The line through $(b,0)$ and $(2,2)$ has slope $m_2=(2-0)/(2-b)=2/(2-b)$.",
+        "(i) Perpendicular lines satisfy $m_1m_2=-1$: $(1-a)2/(2-b)=-1$. Rearranging gives $\\boxed{2a+b=4}$.",
+        "(ii) Parallel lines satisfy $m_1=m_2$: $(1-a)=2/(2-b)$. Multiplying out gives $\\boxed{ab-2a-b=0}$."
+      ],
+      "answer": "Perpendicular: $2a+b=4$; parallel: $ab-2a-b=0$"
+    },
+    "written-buet-2021-2022-004": {
+      "sourcePages": [],
+      "steps": [
+        "Multiply numerator and denominator by the conjugate $\\sqrt{1+x}+\\sqrt{1-x}$.",
+        "The numerator difference of squares is $(1+x)-(1-x)=2x$. After cancelling $x$, the expression is $2/[\\sqrt{1+x}+\\sqrt{1-x}]$.",
+        "Taking $x\\to0$ gives $2/(1+1)=\\boxed{1}$."
+      ],
+      "answer": "$1$"
+    },
+    "written-buet-2021-2022-005": {
+      "sourcePages": [
+        99
+      ],
+      "steps": [
+        "Given $f(x)=x+2\\sin x$, differentiate: $f'(x)=1+2\\cos x$ and $f''(x)=-2\\sin x$.",
+        "Stationary points satisfy $1+2\\cos x=0$, so $\\cos x=-1/2$. In $[0,2\\pi]$, $x=2\\pi/3$ and $x=4\\pi/3$.",
+        "At $2\\pi/3$, $f''=-\\sqrt3<0$, a local maximum: $f=2\\pi/3+\\sqrt3$. At $4\\pi/3$, $f''=\\sqrt3>0$, a local minimum: $f=4\\pi/3-\\sqrt3$.",
+        "Check endpoints: $f(0)=0$ and $f(2\\pi)=2\\pi$. Thus the absolute minimum is 0 at 0, and the absolute maximum is $2\\pi$ at $2\\pi$.",
+        "Inflection requires $f''=0$, so $x=0,\\pi,2\\pi$. Concavity changes only at the interior value $x=\\pi$, giving inflection point $(\\pi,\\pi)$."
+      ],
+      "answer": "Local max at $2\\pi/3$; local min at $4\\pi/3$; absolute extrema at endpoints; inflection $(\\pi,\\pi)$"
+    },
+    "written-buet-2021-2022-006": {
+      "sourcePages": [],
+      "steps": [
+        "The centroid is $G=((5-2+1)/3,(3+0+1)/3)=(4/3,4/3)$.",
+        "Let the circumcenter be $(h,k)$. Equating its squared distances to A and B yields $7h+3k=15$.",
+        "Equating its squared distances to B and C yields $3h+k=-1$. Solving gives $(h,k)=(-9,26)$.",
+        "Distance from circumcenter to centroid is $\\sqrt{(-9-4/3)^2+(26-4/3)^2}=\\boxed{\\sqrt{6437}/3}\\approx26.73$."
+      ],
+      "answer": "$\\sqrt{6437}/3\\approx26.73$ units"
+    },
+    "written-buet-2021-2022-007": {
+      "sourcePages": [],
+      "steps": [
+        "The polynomial has real coefficients. Therefore the conjugate $3+i$ is a root whenever $3-i$ is a root.",
+        "The quadratic factor for these roots is $(x-(3-i))(x-(3+i))=x^2-6x+10$.",
+        "Divide $x^4-9x^3+30x^2-42x+20$ by $x^2-6x+10$ to obtain $x^2-3x+2=(x-1)(x-2)$.",
+        "The remaining roots are $\\boxed{3+i,1,2}$."
+      ],
+      "answer": "$3+i,\\;1,\\;2$"
+    },
+    "written-buet-2021-2022-008": {
+      "sourcePages": [
+        99
+      ],
+      "steps": [
+        "Let the radii of the largest, middle, and smallest circles be $r_1=4$, $r_2=2$, and $r_3=r$. All are tangent to the same straight line and mutually tangent.",
+        "For two circles of radii $r_i,r_j$ tangent to the line, the horizontal distance between their tangency points is $2\\sqrt{r_ir_j}$.",
+        "The gap tangency distance for the large and middle circles equals the sum for the two smaller pairs: $2\\sqrt{r_1r_2}=2\\sqrt{r_1r}+2\\sqrt{r_2r}$.",
+        "Cancel 2 and substitute: $\\sqrt8=2\\sqrt r+\\sqrt2\\sqrt r=(2+\\sqrt2)\\sqrt r$.",
+        "Thus $r=8/(2+\\sqrt2)^2=\\boxed{0.686}$ units approximately."
+      ],
+      "answer": "Approximately $0.686$ units"
+    },
+    "written-buet-2021-2022-009": {
+      "sourcePages": [],
+      "steps": [
+        "Model the tunnel as the upper half of an ellipse centered at the origin. Its semi-major horizontal axis is $a=36/2=18$ ft and semi-minor vertical axis is $b=15$ ft.",
+        "The ellipse equation is $x^2/18^2+y^2/15^2=1$.",
+        "A 12-ft-wide truck centered in the tunnel has its upper corners at $x=\\pm6$ ft. The available height there is $y=15\\sqrt{1-6^2/18^2}$.",
+        "So $y=15\\sqrt{8/9}=\\boxed{10\\sqrt2\\,\\text{ft}}\\approx14.14$ ft."
+      ],
+      "answer": "$10\\sqrt2\\approx14.14$ ft"
+    },
+    "written-buet-2021-2022-010": {
+      "sourcePages": [],
+      "steps": [
+        "Let the plane make angle $\\theta$ with the horizontal. A force of 4 kg-wt parallel to the plane balances the component of weight down the plane: $w\\sin\\theta=4$.",
+        "A horizontal force of 5 kg-wt has component $5\\cos\\theta$ parallel to the plane. When it alone supports the body, $5\\cos\\theta=w\\sin\\theta$.",
+        "Using $w\\sin\\theta=4$, obtain $5\\cos\\theta=4$, so $\\cos\\theta=0.8$ and $\\sin\\theta=0.6$.",
+        "Then $w=4/0.6=\\boxed{20/3\\,\\text{kg-wt}}\\approx6.67$ kg-wt."
+      ],
+      "answer": "$6.67$ kg-wt"
+    },
+    "written-buet-2021-2022-011": {
+      "sourcePages": [],
+      "steps": [
+        "Let the rod's weight be $W$ and its center of gravity be distance $x$ from the end where the loads are suspended.",
+        "With load $P$ and fulcrum at distance $c$, moment balance about the fulcrum gives $Pc=W(x-c)$.",
+        "With load $Q$ and fulcrum at distance $d$, $Qd=W(x-d)$.",
+        "Subtract the second equation from the first: $Pc-Qd=W(d-c)$.",
+        "Therefore $\\boxed{W=(Pc-Qd)/(d-c)}$."
+      ],
+      "answer": "$\\dfrac{Pc-Qd}{d-c}$"
+    }
+  }
+}

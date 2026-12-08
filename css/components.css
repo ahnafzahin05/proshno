@@ -92,6 +92,15 @@
 .q__tags summary { cursor:pointer; color:var(--accent); -webkit-tap-highlight-color:transparent; -webkit-user-select:none; user-select:none; touch-action:manipulation; transition:color .16s ease; }
 .q__tags[open] > summary { color:var(--accent-strong); }
 .q__tags p { margin:.4rem 0 0; }
+.q__solution { flex:1 0 100%; margin-top:.15rem; border-top:1px solid var(--line); color:var(--ink); }
+.q__solution summary { width:max-content; padding:.65rem .1rem .1rem; cursor:pointer; color:var(--accent-strong); font:600 .82rem/1.5 var(--font-ui); -webkit-tap-highlight-color:transparent; touch-action:manipulation; }
+.q__solution[open] summary { margin-bottom:.45rem; }
+.q__solution-body { max-width:72ch; padding:.05rem 0 .25rem; color:var(--ink-soft); font:400 .95rem/1.75 var(--font-read); }
+.q__solution-body p { margin:.35rem 0 .65rem; overflow-wrap:anywhere; }
+.q__solution-body p:last-child { margin-bottom:0; }
+.q__solution-body .katex-display { overflow-x:auto; overflow-y:hidden; padding:.2rem 0; }
+.q__solution-note, .q__solution-source { color:var(--ink-soft); font:400 .75rem/1.55 var(--font-ui); }
+.q__solution summary:focus-visible { outline:2px solid var(--accent); outline-offset:3px; border-radius:3px; }
 
 @media (max-width: 640px) {
   .home-hero { padding:1.45rem 1.25rem; }
